@@ -8,8 +8,12 @@
 <!-- projects:auto:end -->
 
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/memory-zh-m.svg#night">
-  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/memory-zh-m.svg">
+  <source media="(max-width: 368px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/memory-zh-xs.svg#night">
+  <source media="(max-width: 368px)" srcset="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/memory-zh-xs.svg">
+  <source media="(max-width: 512px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/memory-zh-m.svg#night">
+  <source media="(max-width: 512px)" srcset="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/memory-zh-m.svg">
+  <source media="(max-width: 749px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/memory-zh-tab.svg#night">
+  <source media="(max-width: 749px)" srcset="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/memory-zh-tab.svg">
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/memory-zh.svg#night">
   <img width="100%" src="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/memory-zh.svg" alt="模型记忆">
 </picture>
@@ -44,8 +48,12 @@
 </details>
 
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/training-zh-m.svg#night">
-  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/training-zh-m.svg">
+  <source media="(max-width: 368px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/training-zh-xs.svg#night">
+  <source media="(max-width: 368px)" srcset="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/training-zh-xs.svg">
+  <source media="(max-width: 512px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/training-zh-m.svg#night">
+  <source media="(max-width: 512px)" srcset="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/training-zh-m.svg">
+  <source media="(max-width: 749px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/training-zh-tab.svg#night">
+  <source media="(max-width: 749px)" srcset="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/training-zh-tab.svg">
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/training-zh.svg#night">
   <img width="100%" src="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/training-zh.svg" alt="训练与更新">
 </picture>
@@ -80,8 +88,12 @@
 </details>
 
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/inference-zh-m.svg#night">
-  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/inference-zh-m.svg">
+  <source media="(max-width: 368px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/inference-zh-xs.svg#night">
+  <source media="(max-width: 368px)" srcset="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/inference-zh-xs.svg">
+  <source media="(max-width: 512px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/inference-zh-m.svg#night">
+  <source media="(max-width: 512px)" srcset="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/inference-zh-m.svg">
+  <source media="(max-width: 749px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/inference-zh-tab.svg#night">
+  <source media="(max-width: 749px)" srcset="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/inference-zh-tab.svg">
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/inference-zh.svg#night">
   <img width="100%" src="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/inference-zh.svg" alt="推理与部署">
 </picture>
@@ -110,14 +122,18 @@
 </details>
 
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/attention-zh-m.svg#night">
-  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/attention-zh-m.svg">
+  <source media="(max-width: 368px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/attention-zh-xs.svg#night">
+  <source media="(max-width: 368px)" srcset="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/attention-zh-xs.svg">
+  <source media="(max-width: 512px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/attention-zh-m.svg#night">
+  <source media="(max-width: 512px)" srcset="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/attention-zh-m.svg">
+  <source media="(max-width: 749px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/attention-zh-tab.svg#night">
+  <source media="(max-width: 749px)" srcset="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/attention-zh-tab.svg">
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/attention-zh.svg#night">
   <img width="100%" src="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/attention-zh.svg" alt="核验与蒸馏">
 </picture>
 
 在一个有 65,536 个位置的测试里，只看输出的 11 个数，能找出注意力层漏看或多看的那个位置吗？<br>
-<a href="https://github.com/Myles-AI-Research/attention-visibility" title="注意力掩码测试"><img src="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/open-zh.svg" height="34" alt="项目"></a><a href="https://github.com/Myles-AI-Research/attention-visibility/blob/main/manuscript/paper.pdf" title="注意力掩码测试 · PDF"><img src="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-AI-Research/attention-visibility/blob/main/checks/Contract.lean" title="注意力掩码测试 · Lean"><img src="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a><a href="https://github.com/Myles-AI-Research/attention-visibility#try-one-row" title="注意力掩码测试 · 动手试算"><img src="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/try-zh.svg" height="34" alt="试算"></a>
+<a href="https://github.com/Myles-AI-Research/attention-visibility" title="注意力掩码测试"><picture><source media="(max-width: 389px)" srcset="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/open-zh-short.svg"><img src="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/open-zh.svg" height="34" alt="项目"></picture></a><a href="https://github.com/Myles-AI-Research/attention-visibility/blob/main/manuscript/paper.pdf" title="注意力掩码测试 · PDF"><picture><source media="(max-width: 389px)" srcset="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/pdf-short.svg"><img src="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></picture></a><a href="https://github.com/Myles-AI-Research/attention-visibility/blob/main/checks/Contract.lean" title="注意力掩码测试 · Lean"><picture><source media="(max-width: 389px)" srcset="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/lean-short.svg"><img src="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></picture></a><a href="https://github.com/Myles-AI-Research/attention-visibility#try-one-row" title="注意力掩码测试 · 动手试算"><picture><source media="(max-width: 389px)" srcset="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/try-zh-short.svg"><img src="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/try-zh.svg" height="34" alt="试算"></picture></a>
 
 <details>
 <summary>还有 3 个问题</summary>
@@ -134,8 +150,12 @@
 </details>
 
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/decisions-zh-m.svg#night">
-  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/decisions-zh-m.svg">
+  <source media="(max-width: 368px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/decisions-zh-xs.svg#night">
+  <source media="(max-width: 368px)" srcset="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/decisions-zh-xs.svg">
+  <source media="(max-width: 512px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/decisions-zh-m.svg#night">
+  <source media="(max-width: 512px)" srcset="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/decisions-zh-m.svg">
+  <source media="(max-width: 749px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/decisions-zh-tab.svg#night">
+  <source media="(max-width: 749px)" srcset="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/decisions-zh-tab.svg">
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/decisions-zh.svg#night">
   <img width="100%" src="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/decisions-zh.svg" alt="信息与决策">
 </picture>

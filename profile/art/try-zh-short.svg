@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="56" height="34" viewBox="0 0 56 34" role="img" aria-label="试算"><title>试算</title>
+<style>
+svg{color:#264a72}.b{color:#185995}.a{color:#a34b0b}.c{color:#3e6d94}
+.core{fill:currentColor}
+@media(prefers-color-scheme:dark){.core{fill:#fff}}
+#night:target .core{fill:#fff}#day:target .core{fill:currentColor}
+@media(prefers-color-scheme:light){.s{stroke-width:1.55px}}
+@media(prefers-color-scheme:dark){svg{color:#c3d8ef}.b{color:#8fc7ff}.a{color:#ffc48d}.c{color:#b2ceee}}
+#night:target{color:#c3d8ef}#night:target .b{color:#8fc7ff}#night:target .a{color:#ffc48d}#night:target .c{color:#b2ceee}
+#day:target{color:#264a72}#day:target .b{color:#2564aa}#day:target .a{color:#b3550f}#day:target .c{color:#4b79a0}
+</style>
+<defs>
+<linearGradient id="s"><stop stop-color="#548ccc" stop-opacity="0"/><stop offset=".28" stop-color="#5689cd"/><stop offset=".57" stop-color="#a0bde3"/><stop offset=".78" stop-color="#e99e60"/><stop offset="1" stop-color="#d07833" stop-opacity="0"/></linearGradient>
+<radialGradient id="blue"><stop stop-color="#d7f2ff"/><stop offset=".13" stop-color="#6aadff" stop-opacity=".9"/><stop offset=".4" stop-color="#4c96ff" stop-opacity=".36"/><stop offset="1" stop-color="#3877eb" stop-opacity="0"/></radialGradient>
+<radialGradient id="gold"><stop stop-color="#fff6e6"/><stop offset=".12" stop-color="#ffc782" stop-opacity=".97"/><stop offset=".34" stop-color="#e78a43" stop-opacity=".51"/><stop offset="1" stop-color="#e07a49" stop-opacity="0"/></radialGradient>
+</defs><g id="day"><g id="night"><path class="a" d="M4 11L13 17L4 23Z" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity="1" stroke-width="1.55"/><path fill="currentColor" d="M23.33 12.76H28.5Q28.49 11.45 28.49 9.91H29.61Q29.58 11.6 29.59 12.76H33.09V13.79H29.61Q29.75 19.78 30.95 21.95Q31.39 22.69 31.69 22.69Q31.93 22.69 32.03 22.12Q32.17 21.26 32.24 19.87Q32.85 20.11 33.3 20.24Q33.12 21.84 32.95 22.67Q32.72 23.86 31.76 23.86Q30.97 23.86 30.19 22.77Q28.74 20.68 28.53 13.79H23.33ZM23.08 21.85Q24.15 21.71 25.32 21.53V17.14H23.29V16.13H28.19V17.14H26.36V21.36Q27.47 21.18 28.67 20.96Q28.64 21.53 28.64 22.06Q25.54 22.56 23.36 22.96ZM23.62 18.98Q23.69 19.77 23.77 20.35Q22.82 21.26 21.87 22.23Q21.44 22.69 21.14 23.1L20.35 22.19Q20.84 21.64 20.84 20.83V15.62H19.2V14.62H21.92V20.7Q22.68 19.97 23.62 18.98ZM20.59 10.28Q21.86 11.53 22.82 12.63L21.89 13.44Q21 12.26 19.78 11ZM30.14 10.91 30.8 10.23Q31.93 11.06 32.59 11.7L31.81 12.49Q31.04 11.66 30.14 10.91ZM35.74 13.55H38.1Q37.57 12.9 37.05 12.34L37.56 11.97H36.37Q35.53 13.02 34.46 13.92Q34.14 13.57 33.75 13.2Q35.49 11.84 36.5 9.89H37.7Q37.37 10.54 36.96 11.15H41.08V11.97H37.9Q38.41 12.48 38.92 13.04L38.24 13.55H44.77Q44.23 12.93 43.58 12.34L44.06 11.97H42.65Q42.1 12.82 41.49 13.5Q41.13 13.17 40.63 12.83Q41.83 11.57 42.61 9.89H43.83Q43.5 10.55 43.16 11.15H47.65V11.97H44.42Q45.03 12.47 45.54 13L44.86 13.55H45.95V19.93H44.96V19.46H36.74V19.93H35.74ZM33.89 20.62H37.74Q37.8 20.22 37.8 19.73H38.83Q38.83 20.2 38.78 20.62H43.42V19.74H44.47V20.62H47.82V21.5H44.47V23.88H43.42V21.5H38.63Q38.12 23.4 35.28 24Q35.01 23.56 34.65 23.07Q37.01 22.67 37.53 21.5H33.89ZM44.96 14.35H36.74V15.3H44.96ZM36.74 18.67H44.96V17.72H36.74ZM36.74 16.98H44.96V16.03H36.74Z"/></g></g></svg>

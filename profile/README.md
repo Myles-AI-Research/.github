@@ -8,8 +8,12 @@ I use math and small experiments to study how AI models work. How much informati
 <!-- projects:auto:end -->
 
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/memory-en-m.svg#night">
-  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/memory-en-m.svg">
+  <source media="(max-width: 368px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/memory-en-xs.svg#night">
+  <source media="(max-width: 368px)" srcset="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/memory-en-xs.svg">
+  <source media="(max-width: 512px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/memory-en-m.svg#night">
+  <source media="(max-width: 512px)" srcset="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/memory-en-m.svg">
+  <source media="(max-width: 979px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/memory-en-tab.svg#night">
+  <source media="(max-width: 979px)" srcset="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/memory-en-tab.svg">
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/memory-en.svg#night">
   <img width="100%" src="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/memory-en.svg" alt="Model memory">
 </picture>
@@ -44,8 +48,12 @@ If we can revisit the data, how much memory do we need for one prediction?<br>
 </details>
 
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/training-en-m.svg#night">
-  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/training-en-m.svg">
+  <source media="(max-width: 368px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/training-en-xs.svg#night">
+  <source media="(max-width: 368px)" srcset="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/training-en-xs.svg">
+  <source media="(max-width: 512px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/training-en-m.svg#night">
+  <source media="(max-width: 512px)" srcset="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/training-en-m.svg">
+  <source media="(max-width: 979px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/training-en-tab.svg#night">
+  <source media="(max-width: 979px)" srcset="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/training-en-tab.svg">
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/training-en.svg#night">
   <img width="100%" src="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/training-en.svg" alt="Training">
 </picture>
@@ -80,8 +88,12 @@ With only a few bits about the input, is its reordered version the best training
 </details>
 
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/inference-en-m.svg#night">
-  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/inference-en-m.svg">
+  <source media="(max-width: 368px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/inference-en-xs.svg#night">
+  <source media="(max-width: 368px)" srcset="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/inference-en-xs.svg">
+  <source media="(max-width: 512px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/inference-en-m.svg#night">
+  <source media="(max-width: 512px)" srcset="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/inference-en-m.svg">
+  <source media="(max-width: 979px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/inference-en-tab.svg#night">
+  <source media="(max-width: 979px)" srcset="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/inference-en-tab.svg">
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/inference-en.svg#night">
   <img width="100%" src="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/inference-en.svg" alt="Inference">
 </picture>
@@ -110,14 +122,18 @@ How much dependence between parallel samples can one shared random choice preser
 </details>
 
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/attention-en-m.svg#night">
-  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/attention-en-m.svg">
+  <source media="(max-width: 368px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/attention-en-xs.svg#night">
+  <source media="(max-width: 368px)" srcset="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/attention-en-xs.svg">
+  <source media="(max-width: 512px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/attention-en-m.svg#night">
+  <source media="(max-width: 512px)" srcset="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/attention-en-m.svg">
+  <source media="(max-width: 979px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/attention-en-tab.svg#night">
+  <source media="(max-width: 979px)" srcset="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/attention-en-tab.svg">
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/attention-en.svg#night">
   <img width="100%" src="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/attention-en.svg" alt="Verification">
 </picture>
 
 In a test with 65,536 positions, can 11 numbers reveal which position an attention layer missed or included by mistake?<br>
-<a href="https://github.com/Myles-AI-Research/attention-visibility" title="Testing attention masks"><img src="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/open-en.svg" height="34" alt="Project"></a><a href="https://github.com/Myles-AI-Research/attention-visibility/blob/main/manuscript/paper.pdf" title="Testing attention masks · PDF"><img src="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-AI-Research/attention-visibility/blob/main/checks/Contract.lean" title="Testing attention masks · Lean"><img src="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a><a href="https://github.com/Myles-AI-Research/attention-visibility#try-one-row" title="Testing attention masks · Try the test"><img src="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/try-en.svg" height="34" alt="Try"></a>
+<a href="https://github.com/Myles-AI-Research/attention-visibility" title="Testing attention masks"><picture><source media="(max-width: 389px)" srcset="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/open-en-short.svg"><img src="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/open-en.svg" height="34" alt="Project"></picture></a><a href="https://github.com/Myles-AI-Research/attention-visibility/blob/main/manuscript/paper.pdf" title="Testing attention masks · PDF"><picture><source media="(max-width: 389px)" srcset="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/pdf-short.svg"><img src="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></picture></a><a href="https://github.com/Myles-AI-Research/attention-visibility/blob/main/checks/Contract.lean" title="Testing attention masks · Lean"><picture><source media="(max-width: 389px)" srcset="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/lean-short.svg"><img src="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></picture></a><a href="https://github.com/Myles-AI-Research/attention-visibility#try-one-row" title="Testing attention masks · Try the test"><picture><source media="(max-width: 389px)" srcset="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/try-en-short.svg"><img src="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/try-en.svg" height="34" alt="Try"></picture></a>
 
 <details>
 <summary>3 more questions</summary>
@@ -134,8 +150,12 @@ How accurately can a few extra bytes estimate tail probability at a new temperat
 </details>
 
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/decisions-en-m.svg#night">
-  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/decisions-en-m.svg">
+  <source media="(max-width: 368px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/decisions-en-xs.svg#night">
+  <source media="(max-width: 368px)" srcset="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/decisions-en-xs.svg">
+  <source media="(max-width: 512px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/decisions-en-m.svg#night">
+  <source media="(max-width: 512px)" srcset="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/decisions-en-m.svg">
+  <source media="(max-width: 979px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/decisions-en-tab.svg#night">
+  <source media="(max-width: 979px)" srcset="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/decisions-en-tab.svg">
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/decisions-en.svg#night">
   <img width="100%" src="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/decisions-en.svg" alt="Decisions">
 </picture>
