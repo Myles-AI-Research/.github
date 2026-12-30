@@ -47,6 +47,9 @@ If we can revisit the data, how much memory do we need for one prediction?<br>
 
 </details>
 
+<!-- projects:auto:memory:start -->
+<!-- projects:auto:memory:end -->
+
 <picture>
   <source media="(max-width: 368px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/training-en-xs.svg#night">
   <source media="(max-width: 368px)" srcset="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/training-en-xs.svg">
@@ -87,6 +90,9 @@ With only a few bits about the input, is its reordered version the best training
 
 </details>
 
+<!-- projects:auto:training:start -->
+<!-- projects:auto:training:end -->
+
 <picture>
   <source media="(max-width: 368px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/inference-en-xs.svg#night">
   <source media="(max-width: 368px)" srcset="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/inference-en-xs.svg">
@@ -121,6 +127,9 @@ How much dependence between parallel samples can one shared random choice preser
 
 </details>
 
+<!-- projects:auto:inference:start -->
+<!-- projects:auto:inference:end -->
+
 <picture>
   <source media="(max-width: 368px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/attention-en-xs.svg#night">
   <source media="(max-width: 368px)" srcset="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/attention-en-xs.svg">
@@ -148,6 +157,9 @@ How accurately can a few extra bytes estimate tail probability at a new temperat
 <a href="https://github.com/Myles-AI-Research/softmax-tail-mass" title="Softmax tail mass at a new temperature"><img src="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/open-en.svg" height="34" alt="Project"></a><a href="https://github.com/Myles-AI-Research/softmax-tail-mass/blob/main/paper.pdf" title="Softmax tail mass at a new temperature · PDF"><img src="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-AI-Research/softmax-tail-mass/blob/main/Bounds.lean" title="Softmax tail mass at a new temperature · Lean"><img src="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
 
 </details>
+
+<!-- projects:auto:attention:start -->
+<!-- projects:auto:attention:end -->
 
 <picture>
   <source media="(max-width: 368px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/decisions-en-xs.svg#night">
@@ -182,6 +194,12 @@ Can adaptive sampling make an unbiased estimate of a weighted mean more accurate
 <a href="https://github.com/Myles-AI-Research/unbiased-weighted-summation" title="Adaptive sampling for weighted means"><img src="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/open-en.svg" height="34" alt="Project"></a><a href="https://github.com/Myles-AI-Research/unbiased-weighted-summation/blob/main/paper.pdf" title="Adaptive sampling for weighted means · PDF"><img src="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-AI-Research/unbiased-weighted-summation/blob/main/Proof.lean" title="Adaptive sampling for weighted means · Lean"><img src="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
 
 </details>
+
+<!-- projects:auto:decisions:start -->
+<!-- projects:auto:decisions:end -->
+
+<!-- projects:auto:series:start -->
+<!-- projects:auto:series:end -->
 
 > I choose problems with Codex and other AI assistants. They do much of the reading, math, coding, testing and writing.
 >

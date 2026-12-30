@@ -47,6 +47,9 @@
 
 </details>
 
+<!-- projects:auto:memory:start -->
+<!-- projects:auto:memory:end -->
+
 <picture>
   <source media="(max-width: 368px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/training-zh-xs.svg#night">
   <source media="(max-width: 368px)" srcset="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/training-zh-xs.svg">
@@ -87,6 +90,9 @@
 
 </details>
 
+<!-- projects:auto:training:start -->
+<!-- projects:auto:training:end -->
+
 <picture>
   <source media="(max-width: 368px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/inference-zh-xs.svg#night">
   <source media="(max-width: 368px)" srcset="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/inference-zh-xs.svg">
@@ -121,6 +127,9 @@
 
 </details>
 
+<!-- projects:auto:inference:start -->
+<!-- projects:auto:inference:end -->
+
 <picture>
   <source media="(max-width: 368px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/attention-zh-xs.svg#night">
   <source media="(max-width: 368px)" srcset="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/attention-zh-xs.svg">
@@ -148,6 +157,9 @@
 <a href="https://github.com/Myles-AI-Research/softmax-tail-mass" title="改变温度后的 softmax 尾部概率"><img src="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/open-zh.svg" height="34" alt="项目"></a><a href="https://github.com/Myles-AI-Research/softmax-tail-mass/blob/main/paper.pdf" title="改变温度后的 softmax 尾部概率 · PDF"><img src="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-AI-Research/softmax-tail-mass/blob/main/Bounds.lean" title="改变温度后的 softmax 尾部概率 · Lean"><img src="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
 
 </details>
+
+<!-- projects:auto:attention:start -->
+<!-- projects:auto:attention:end -->
 
 <picture>
   <source media="(max-width: 368px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/decisions-zh-xs.svg#night">
@@ -182,6 +194,12 @@
 <a href="https://github.com/Myles-AI-Research/unbiased-weighted-summation" title="自适应采样与加权平均"><img src="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/open-zh.svg" height="34" alt="项目"></a><a href="https://github.com/Myles-AI-Research/unbiased-weighted-summation/blob/main/paper.pdf" title="自适应采样与加权平均 · PDF"><img src="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-AI-Research/unbiased-weighted-summation/blob/main/Proof.lean" title="自适应采样与加权平均 · Lean"><img src="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
 
 </details>
+
+<!-- projects:auto:decisions:start -->
+<!-- projects:auto:decisions:end -->
+
+<!-- projects:auto:series:start -->
+<!-- projects:auto:series:end -->
 
 > 我和 Codex 等 AI 助手一起选题。它们承担了大部分文献阅读、推导、编程、测试和写作。
 >
