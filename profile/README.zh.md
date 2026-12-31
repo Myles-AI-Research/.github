@@ -48,6 +48,10 @@
 </details>
 
 <!-- projects:auto:memory:start -->
+
+预测同样难猜，抗扰能力能差多少？<br>
+<a href="https://github.com/Myles-AI-Research/softmax-robustness/blob/main/README.zh.md"><img src="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/open-zh.svg" height="34" alt="项目"></a><a href="https://github.com/Myles-AI-Research/softmax-robustness/blob/main/manuscript/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-AI-Research/softmax-robustness/blob/main/Formal/Accepted.lean"><img src="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
+
 <!-- projects:auto:memory:end -->
 
 <picture>

@@ -48,6 +48,10 @@ If we can revisit the data, how much memory do we need for one prediction?<br>
 </details>
 
 <!-- projects:auto:memory:start -->
+
+Equal entropy can hide a logarithmic gap in optimal perturbation radii for a shared softmax head.<br>
+<a href="https://github.com/Myles-AI-Research/softmax-robustness"><img src="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/open-en.svg" height="34" alt="Project"></a><a href="https://github.com/Myles-AI-Research/softmax-robustness/blob/main/manuscript/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-AI-Research/softmax-robustness/blob/main/Formal/Accepted.lean"><img src="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
+
 <!-- projects:auto:memory:end -->
 
 <picture>
