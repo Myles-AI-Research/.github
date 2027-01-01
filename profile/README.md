@@ -7,7 +7,7 @@ How much can a model forget and still give the same answer? I study questions li
 <!-- directory:areas -->
 
 <!-- projects:auto:start -->
-<!-- directory:8983299e2d009c8b5038cd9a8071c30b:d8e3e59d8739c3a22bf52aa427925fdb -->
+<!-- directory:810e0ab896928392781cece4490de585:d8e3e59d8739c3a22bf52aa427925fdb -->
 
 <picture>
   <source media="(max-width: 368px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-AI-Research/.github/main/profile/art/memory-en-xs.svg#night">
